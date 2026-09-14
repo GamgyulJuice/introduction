@@ -29,7 +29,7 @@ async function ensureAnonymousSession() {
   const { data: { session } } = await supabase.auth.getSession();
   if (session) { currentUserId = session.user.id; return true; }
   const { data, error } = await supabase.auth.signInAnonymously();
-  if (error) { console.error(error); setStatus('익명 인증을 시작하지 못했습니다. Supabase에서 Anonymous Sign-ins를 켜주세요.', 'error'); return false; }
+  if (error) { console.error(error); setStatus(`익명 인증 오류: ${error.message}`, 'error'); return false; }
   currentUserId = data.user.id; return true;
 }
 async function loadEntries() {
