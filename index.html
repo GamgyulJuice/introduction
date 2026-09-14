@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>이기운을 소개합니다.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700;900&family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <h1 id="page-title">&lt;이기운&gt;을<br />소개합니다.</h1>
+          <p class="tagline">"좋아하는 장면을 모아, 다음 이야기를 만듭니다."</p>
+          <dl class="profile">
+            <div><dt>이름</dt><dd>이기운</dd></div>
+            <div><dt>학과</dt><dd>자유전공학부</dd></div>
+            <div><dt>학번</dt><dd>23학번</dd></div>
+            <div><dt>나이</dt><dd>2004년생 · 만 21세</dd></div>
+            <div><dt>취미</dt><dd>콘서트, 영화 관람</dd></div>
+          </dl>
+        </div>
+        <figure class="portrait">
+          <img src="mongolia-photo.jpg" alt="몽골의 넓은 초원에서 두 팔을 벌리고 있는 이기운" />
+          <figcaption>MONGOLIA, JUNE 2026</figcaption>
+        </figure>
+      </section>
+
+      <section class="about section-grid" aria-labelledby="making-title">
+        <div class="section-label"><span>01</span> ABOUT</div>
+        <div class="section-content">
+          <h2 id="making-title">지금까지<br /><em>해온 것</em></h2>
+          <p class="statement">아직 많은 것을 만들어보진 못했지만 DWNC에서 많은 프로그램들을 제작하길 기대합니다</p>
+        </div>
+      </section>
+
+      <section class="contact section-grid" aria-labelledby="contact-title">
+        <div class="section-label"><span>02</span> CONTACT</div>
+        <div class="section-content">
+          <h2 id="contact-title">함께 이야기해요.</h2>
+          <div class="contact-links">
+            <a href="https://www.instagram.com/kiun_2ee/" target="_blank" rel="noreferrer"><small>INSTAGRAM</small><strong>@kiun_2ee</strong><b>↗</b></a>
+            <a href="mailto:woon1226@snu.ac.kr"><small>SNU EMAIL</small><strong>woon1226@snu.ac.kr</strong><b>↗</b></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="guestbook section-grid" aria-labelledby="guestbook-title">
+        <div class="section-label"><span>03</span> GUESTBOOK</div>
+        <div class="section-content">
+          <h2 id="guestbook-title">한 줄을<br /><em>남겨주세요.</em></h2>
+          <form id="guestbook-form">
+            <p id="form-status" class="form-status" aria-live="polite"></p>
+            <label><span>NAME</span><input id="guest-name" maxlength="20" placeholder="이름" required /></label>
+            <label><span>MESSAGE</span><textarea id="guest-message" maxlength="120" placeholder="기운에게 전하고 싶은 말을 적어주세요." required></textarea></label>
+            <button type="submit"><span id="submit-label">방명록 남기기</span> <span>→</span></button>
+          </form>
+          <div class="entries-heading"><span>RECENT NOTES</span><span id="entry-count">00</span></div>
+          <div id="guestbook-entries" class="entries" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+    <footer><span>LEE KIEWOON</span><span>DESIGNED FOR A NEW CHAPTER</span><span>© 2026</span></footer>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
