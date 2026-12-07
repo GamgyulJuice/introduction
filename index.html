@@ -68,6 +68,13 @@
             <h3 id="snu-title">스누올클<span class="project-period">2026.10.–현재</span></h3>
             <p class="project-subtitle">사용자 조건을 반영한 시간표 자동 추천 서비스</p>
             <p class="project-summary">공강 희망 시간, 학과, 희망 학점 수 등 여러 조건을 반영하는 서비스입니다. 팀원이 제안한 아이디어를 바탕으로 3명이 함께 제작하고 있습니다.</p>
+            <p class="project-link"><a href="https://snu-allclear.vercel.app" target="_blank" rel="noopener noreferrer">스누올클 직접 보기 <span aria-hidden="true">↗</span></a></p>
+            <div class="snu-screens">
+              <figure class="project-screen"><a href="assets/snu-desktop.png" target="_blank" rel="noopener" aria-label="스누올클 데스크톱 화면 원본 보기"><img src="assets/snu-desktop.png" width="1440" height="1031" alt="스누올클 배포 화면: 시간표 조건 대화와 선택한 가능 시간 확인" loading="lazy" /></a><figcaption>데스크톱 / 시간표 조건 대화 화면</figcaption></figure>
+              <figure class="project-screen"><a href="assets/snu-availability-mobile.png" target="_blank" rel="noopener" aria-label="스누올클 모바일 화면 원본 보기"><img src="assets/snu-availability-mobile.png" width="390" height="940" alt="스누올클 모바일 화면: 요일별 수업 가능 시간 선택" loading="lazy" /></a><figcaption>모바일 / 수업 가능 시간 선택 화면</figcaption></figure>
+            </div>
+            <p class="project-footnote">실제 배포 사이트에서 캡처한 팀 프로젝트 결과물입니다. 본인 담당은 UI 제작과 이동 시간 데이터 구축입니다.</p>
+
             <dl class="project-facts">
               <div><dt>역할</dt><dd>UI 제작, 강의 간 이동 시간 데이터 구축</dd></div>
               <div><dt>도구</dt><dd>Codex, 카카오맵 API</dd></div>
@@ -92,6 +99,9 @@
             <h3 id="hackathon-title">크라이치즈버거<br />AX 해커톤<span class="project-period">2026.10.31.</span></h3>
             <p class="project-subtitle">매장 운영 관리 디지털 전환 부문 대상</p>
             <p class="project-summary">매장 운영에 문제가 생겼을 때 슈퍼바이저에게 알리는 서비스입니다. 타학교 동아리와 협업한 5인 팀으로 참여했습니다.</p>
+            <p class="project-link"><a href="https://cry-cheese-checklist-xi.vercel.app" target="_blank" rel="noopener noreferrer">매장 운영 관리 서비스 직접 보기 <span aria-hidden="true">↗</span></a></p>
+            <figure class="project-screen phone-screen"><img src="assets/cry-login.png" width="390" height="844" alt="크라이치즈버거 매장 운영 서비스의 근무자·점장·슈퍼바이저 역할별 로그인 화면" loading="lazy" /><figcaption>실제 배포된 역할별 로그인 화면 / 팀 프로젝트 결과물</figcaption></figure>
+            <p class="project-footnote">현재 공개 시연 계정의 연결 오류로 내부 화면 접근이 제한되어, 배포된 로그인 화면을 첨부했습니다. 본인은 안전·식품 상태 관련 알림 기준 수립을 담당했습니다.</p>
             <dl class="project-facts">
               <div><dt>주최</dt><dd>OpenAI Student Collective</dd></div>
               <div><dt>역할</dt><dd>안전·식품 상태 관련 알림 기준 수립</dd></div>
@@ -112,22 +122,7 @@
         </div>
       </section>
 
-      <section class="guestbook section-grid" aria-labelledby="guestbook-title">
-        <div class="section-label"><span>03</span> GUESTBOOK</div>
-        <div class="section-content">
-          <h2 id="guestbook-title">한 줄을<br /><em>남겨주세요.</em></h2>
-          <form id="guestbook-form">
-            <p id="form-status" class="form-status" aria-live="polite"></p>
-            <label><span>NAME</span><input id="guest-name" maxlength="20" placeholder="이름" required /></label>
-            <label><span>MESSAGE</span><textarea id="guest-message" maxlength="120" placeholder="기운에게 전하고 싶은 말을 적어주세요." required></textarea></label>
-            <button type="submit"><span id="submit-label">방명록 남기기</span> <span>→</span></button>
-          </form>
-          <div class="entries-heading"><span>RECENT NOTES</span><span id="entry-count">00</span></div>
-          <div id="guestbook-entries" class="entries" aria-live="polite"></div>
-        </div>
-      </section>
     </main>
     <footer><span>LEE KIEWOON</span><span>DESIGNED FOR A NEW CHAPTER</span><span>© 2026</span></footer>
-    <script type="module" src="script.js"></script>
   </body>
 </html>
