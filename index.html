@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>이기운을 소개합니다.</title>
+    <title>이기운 — 서비스 기획 포트폴리오</title>
+    <meta name="description" content="이기운의 서비스 기획 포트폴리오. 시골로, 스누올클, 크라이치즈버거 AX 해커톤에서 직접 기획하고 구현한 경험을 소개합니다." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700;900&family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&display=swap" rel="stylesheet" />
@@ -11,17 +12,17 @@
   </head>
   <body>
     <main>
+      <nav class="page-nav" aria-label="페이지 내 이동"><a href="#page-title">LEE KIEWOON</a><div><a href="#projects">프로젝트</a><a href="#dwnc">DWNC</a></div></nav>
       <section class="hero" aria-labelledby="page-title">
         <div class="hero-copy">
           <h1 id="page-title">&lt;이기운&gt;을<br />소개합니다.</h1>
-          <p class="tagline">"좋아하는 장면을 모아, 다음 이야기를 만듭니다."</p>
+          <p class="tagline">생각한 기능이 작동할 때,<br />다음 아이디어가 생깁니다.</p>
           <dl class="profile">
             <div><dt>이름</dt><dd>이기운</dd></div>
-            <div><dt>학과</dt><dd>자유전공학부</dd></div>
+            <div><dt>학교</dt><dd>서울대학교 자유전공학부</dd></div>
+            <div><dt>전공</dt><dd>경영학 전공 진입<br /><span class="profile-note">컴퓨터공학 전공 진입 신청 중</span></dd></div>
             <div><dt>학번</dt><dd>23학번</dd></div>
-            <div><dt>나이</dt><dd>2004년생 · 만 21세</dd></div>
-            <div><dt>취미</dt><dd>콘서트, 영화 관람</dd></div>
-          </dl>
+                                  </dl>
         </div>
         <figure class="portrait">
           <img src="mongolia-photo.jpg" alt="몽골의 넓은 초원에서 두 팔을 벌리고 있는 이기운" />
@@ -29,22 +30,85 @@
         </figure>
       </section>
 
-      <section class="about section-grid" aria-labelledby="making-title">
-        <div class="section-label"><span>01</span> ABOUT</div>
-        <div class="section-content">
+
+      <section id="projects" class="about section-grid" aria-labelledby="making-title">
+        <div class="section-label"><span>01</span> PROJECTS</div>
+        <div class="section-content projects-content">
           <h2 id="making-title">지금까지<br /><em>해온 것</em></h2>
-          <p class="statement">아직 많은 것을 만들어보진 못했지만 DWNC에서 많은 프로그램들을 제작하길 기대합니다</p>
+          <p class="statement">필요한 기능을 생각하고, 직접 만들어봅니다.<br />의도한 대로 작동하는지 확인하고 고치는 과정까지.</p>
+
+          <article class="project" aria-labelledby="sigollo-title">
+            <div class="project-topline"><span>01 / SERVICE PROTOTYPE</span><span class="project-badge">1일 프로젝트</span></div>
+            <h3 id="sigollo-title">시골로<span class="project-period">2026.10.03.</span></h3>
+            <p class="project-subtitle">귀농·귀촌 청년을 위한 맞춤형 계획 수립·알림 서비스</p>
+            <p class="project-summary">사용자가 자신의 조건에 맞는 지원사업과 교육 정보를 찾고, 계획에 추가해 마감일까지 챙길 수 있도록 만든 프로토타입입니다.</p>
+            <figure class="project-screen"><img src="assets/sigollo-dashboard.png" width="1859" height="803" alt="시골로 대시보드: 맞춤 정책, 나의 로드맵, 교육 이력 메뉴와 계획 현황" loading="lazy" /><figcaption>시골로 대시보드 / 프로토타입 초기 화면</figcaption></figure>
+            <dl class="project-facts">
+              <div><dt>팀</dt><dd>DWNC 동아리 프로그램, 3인 팀</dd></div>
+              <div><dt>역할</dt><dd>역할 분담과 진행 조율, 서비스 기획, 백엔드 공동 구현</dd></div>
+              <div><dt>도구</dt><dd>Codex, Figma</dd></div>
+            </dl>
+            <div class="project-body">
+              <div><h4>기획에서 구현까지</h4><ul>
+                <li>조건 입력 → 맞춤 정보 확인 → 계획 추가 → 마감일 알림으로 이어지는 이용 흐름을 구성했습니다.</li>
+                <li>지원사업 정보를 크롤링하고 자격조건별 데이터베이스를 만들었습니다. 입력 폼과 계획 저장 기능도 구현했습니다.</li>
+                <li>팀원과 백엔드를 함께 구현하고, 화면의 글꼴과 색상을 정리해 시각적 일관성을 다듬었습니다.</li>
+              </ul></div>
+              <div class="decision"><h4>직접 확인하고 고친 부분</h4><p>희망 시·도를 바꿔도 시·군·구 선택지가 이전 지역 기준으로 남는 오류를 수정했습니다. 선택한 지역에 맞춰 연결된 입력 항목이 갱신되도록 했습니다.</p><p class="flow-note">시·도 변경 <span aria-hidden="true">→</span> 시·군·구 선택지 갱신</p></div>
+            </div>
+            <div class="form-screens" aria-label="시골로 조건 입력 화면">
+              <figure><img src="assets/sigollo-step1.png" width="686" height="659" alt="시골로 1단계 입력 화면: 이주 계획, 현재 지역과 희망 지역 선택" loading="lazy" /><figcaption>01 / 이주 계획과 희망 지역 입력</figcaption></figure>
+              <figure><img src="assets/sigollo-step2.png" width="710" height="782" alt="시골로 2단계 입력 화면: 직업, 소득, 농업 경험과 교육 이력 입력" loading="lazy" /><figcaption>02 / 지원 자격 판단을 위한 준비 상황 입력</figcaption></figure>
+            </div>
+            <p class="project-footnote">핵심 기능을 구현한 프로토타입으로, 추가 개선이 필요한 상태입니다.</p>
+          </article>
+
+          <article class="project" aria-labelledby="snu-title">
+            <div class="project-topline"><span>02 / IN PROGRESS</span><span class="project-badge">제작 중</span></div>
+            <h3 id="snu-title">스누올클<span class="project-period">2026.10.–현재</span></h3>
+            <p class="project-subtitle">사용자 조건을 반영한 시간표 자동 추천 서비스</p>
+            <p class="project-summary">공강 희망 시간, 학과, 희망 학점 수 등 여러 조건을 반영하는 서비스입니다. 팀원이 제안한 아이디어를 바탕으로 3명이 함께 제작하고 있습니다.</p>
+            <dl class="project-facts">
+              <div><dt>역할</dt><dd>UI 제작, 강의 간 이동 시간 데이터 구축</dd></div>
+              <div><dt>도구</dt><dd>Codex, 카카오맵 API</dd></div>
+            </dl>
+            <div class="project-body">
+              <div><h4>직접 맡은 작업</h4><ul>
+                <li>서비스의 기본 UI를 제작했습니다.</li>
+                <li>카카오맵 API로 경로별 이동 시간을 조회하고 데이터베이스에 저장하는 기능을 구현했습니다.</li>
+                <li>차년도 수업 일정 공개 전, 2026년 수업 일정을 기준으로 개발하고 있습니다.</li>
+              </ul></div>
+              <div class="decision"><h4>API 비용을 고려한 설계</h4><p>추천할 때마다 지도 API를 호출하는 대신, 이동 시간 데이터를 미리 저장하고 AI가 해당 데이터를 참고하도록 설계했습니다.</p><p class="project-footnote">이동 시간 조회·저장은 구현했고, 추천 시 DB를 참조하는 방식은 설계 단계입니다.</p></div>
+            </div>
+            <div class="data-flow" aria-label="이동 시간 데이터 활용 구조">
+              <div><small>조회</small><strong>카카오맵 API</strong></div><span aria-hidden="true">→</span>
+              <div><small>구현 완료</small><strong>이동 시간 DB</strong></div><span aria-hidden="true">→</span>
+              <div class="planned"><small>설계 단계</small><strong>시간표 추천에 활용</strong></div>
+            </div>
+          </article>
+
+          <article class="project" aria-labelledby="hackathon-title">
+            <div class="project-topline"><span>03 / HACKATHON</span><span class="project-badge award">부문 대상</span></div>
+            <h3 id="hackathon-title">크라이치즈버거<br />AX 해커톤<span class="project-period">2026.10.31.</span></h3>
+            <p class="project-subtitle">매장 운영 관리 디지털 전환 부문 대상</p>
+            <p class="project-summary">매장 운영에 문제가 생겼을 때 슈퍼바이저에게 알리는 서비스입니다. 타학교 동아리와 협업한 5인 팀으로 참여했습니다.</p>
+            <dl class="project-facts">
+              <div><dt>주최</dt><dd>OpenAI Student Collective</dd></div>
+              <div><dt>역할</dt><dd>안전·식품 상태 관련 알림 기준 수립</dd></div>
+            </dl>
+            <div class="project-body">
+              <div><h4>매장 자료를 알림 조건으로</h4><p>대회에서 제공한 구체적인 매장 자료를 바탕으로, 안전과 식품 상태에 문제가 있을 때 어떤 기준으로 슈퍼바이저에게 알려야 하는지 정리했습니다.</p></div>
+              <div class="decision"><h4>알림 조건의 예시</h4><p>냉장고 온도가 기준을 초과한 상태로 일정 시간 지속되면 슈퍼바이저에게 알리도록, 온도와 지속 시간을 함께 고려했습니다.</p></div>
+            </div>
+          </article>
         </div>
       </section>
 
-      <section class="contact section-grid" aria-labelledby="contact-title">
-        <div class="section-label"><span>02</span> CONTACT</div>
+      <section id="dwnc" class="activities section-grid" aria-labelledby="activity-title">
+        <div class="section-label"><span>02</span> COMMUNITY</div>
         <div class="section-content">
-          <h2 id="contact-title">함께 이야기해요.</h2>
-          <div class="contact-links">
-            <a href="https://www.instagram.com/kiun_2ee/" target="_blank" rel="noreferrer"><small>INSTAGRAM</small><strong>@kiun_2ee</strong><b>↗</b></a>
-            <a href="mailto:woon1226@snu.ac.kr"><small>SNU EMAIL</small><strong>woon1226@snu.ac.kr</strong><b>↗</b></a>
-          </div>
+          <h2 id="activity-title">함께<br /><em>만드는 경험</em></h2>
+          <div class="activity-row"><div><h3>DWNC</h3><p class="activity-period">2026.09.–현재</p></div><p>동아리 프로그램에서 팀원들과 서비스를 기획하고 제작하고 있습니다. 시골로 프로젝트에서는 역할을 나누고 진행을 조율하며, 하루 동안 아이디어를 프로토타입으로 구체화했습니다.</p></div>
         </div>
       </section>
 
